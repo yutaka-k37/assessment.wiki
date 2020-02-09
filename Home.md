@@ -1,1 +1,6 @@
-Welcome to the assessment wiki!
+# あなたのいいところ診断について
+### 使いかた
+あなたの名前を入力して、診断するボタンを押してください
+
+### 制約事項
+Google Chrome でしか動作しません
